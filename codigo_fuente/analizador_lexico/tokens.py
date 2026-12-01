@@ -1,0 +1,51 @@
+# Palabras reservadas
+
+DECLARAR = 10
+FUNCION = 20
+RETORNAR = 21
+IMPRIMIR = 30
+
+MIENTRAS = 200
+PARA = 210
+EN = 211
+RANGO = 212
+SI = 220
+SINO = 230
+
+# Separadores
+
+COMA = 50
+PUNTO_Y_COMA = 60
+
+# Delimitadores
+
+PARENTESIS_APERTURA = 80
+PARENTESIS_CIERRE = 85
+LLAVE_APERTURA = 90
+LLAVE_CIERRE = 95
+
+# Operador de asignacion
+
+ASIGNACION = 65
+
+# Operadores aritmeticos
+
+SUMA = 100
+RESTA = 105
+MULTIPLICACION = 110
+DIVISION = 115
+
+# Operadores de comparacion
+
+MENOR_QUE = 120
+MAYOR_QUE = 125
+MENOR_IGUAL = 130
+MAYOR_IGUAL = 135
+IGUALDAD = 140
+DIFERENTE = 145
+
+# Identificadores y literales
+
+CADENA = 500
+IDENTIFICADOR = 1000
+NUMERO = 2000
