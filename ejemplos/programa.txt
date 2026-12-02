@@ -1,0 +1,54 @@
+let a = 20;
+let b = 10;
+
+let suma = a + b;
+let resta = a - b;
+let producto = a * b;
+let division = a / b;
+
+print("La suma es" + suma);
+print("La resta es" + resta);
+print("El producto es" + producto);
+print("La division es" + division);
+
+func sumar(x, y) {
+    let resultado = x + y;
+    return resultado;
+}
+
+let total = sumar(a, b);
+
+if a > b {
+    print("A es mayor");
+} else {
+    print("B es mayor o igual");
+}
+
+if a >= b {
+    print("Mayor o igual");
+}
+
+if b <= a {
+    print("Menor o igual");
+}
+
+if a == b {
+    print("Iguales");
+}
+
+if a != b {
+    print("Diferentes");
+}
+
+let contador = 0;
+
+while contador < 5 {
+    print(contador);
+    contador = contador + 1;
+}
+
+for i in range(10) {
+    print(i);
+}
+
+print("Programa finalizado");
